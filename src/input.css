@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  colors : {
-    --ink: #0a0a0a;
-    --card: #161616;
-    --gold: #c8a96e;
-    --offwhite: #f0ede8;
-    --muted: #888;
-  }
+  --color-ink: #0a0a0a;
+  --color-card: #161616;
+  --color-gold: #c8a96e;
+  --color-offwhite: #f0ede8;
+  --color-muted: #888888;
+
+  --font-display: "Bebas Neue", sans-serif;
+  --font-sans: "Inter", sans-serif;
 }
 html {
   scroll-behavior: smooth;
@@ -29,7 +30,7 @@ body {
 .hero-watermark {
   position: absolute;
   top: 50%;
-  left: 50%;
+  left: 60%;
   transform: translate(-50%, -50%);
   font-family: "Bebas Neue", sans-serif;
   font-size: clamp(6rem, 22vw, 22rem);
