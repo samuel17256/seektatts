@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seektatts — Tattoo Artist</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body class="bg-ink text-offwhite font-sans selection:bg-gold selection:text-ink">
+
+    <!-- NAV -->
+    <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-ink/70 border-b border-white/5">
+        <div class="mx-auto max-w-7xl flex items-center justify-between px-6 py-4 md:px-10">
+            <a class="font-display text-xl tracking-[0.25em] text-offwhite hover:text-gold transition-colors"
+                href="#hero">SEEKTATTS</a>
+
+            <ul id="desktop-nav" class="hidden md:flex items-center gap-10 text-sm tracking-wide uppercase text-muted">
+                <li><a href="#about" class="hover:text-gold transition-colors">About</a></li>
+                <li><a href="#work" class="hover:text-gold transition-colors">Work</a></li>
+                <li><a href="#pricing" class="hover:text-gold transition-colors">Pricing</a></li>
+                <li><a href="#booking" class="hover:text-gold transition-colors">Book</a></li>
+                <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+
+            <button id="hamburger" aria-label="Toggle menu" class="md:hidden flex flex-col gap-1.25 p-2">
+                <span class="hamburger-line line1"></span>
+                <span class="hamburger-line line2"></span>
+                <span class="hamburger-line line3"></span>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden border-t border-white/5 bg-ink">
+            <div class="flex flex-col px-6 py-2 text-sm uppercase tracking-wide text-muted">
+                <a href="#about"
+                    class="mobile-link py-3 border-b border-white/5 hover:text-gold transition-colors">About</a>
+                <a href="#work"
+                    class="mobile-link py-3 border-b border-white/5 hover:text-gold transition-colors">Work</a>
+                <a href="#pricing"
+                    class="mobile-link py-3 border-b border-white/5 hover:text-gold transition-colors">Pricing</a>
+                <a href="#booking"
+                    class="mobile-link py-3 border-b border-white/5 hover:text-gold transition-colors">Book</a>
+                <a href="#contact" class="mobile-link py-3 hover:text-gold transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+        <div class="hero-watermark">SEEKTATTS</div>
+        <div
+            class="absolute left-6 md:left-10 top-1/2 -translate-y-1/2 w-px h-2/3 bg-linear-to-b from-transparent via-gold/40 to-transparent hidden md:block">
+        </div>
+
+        <div class="relative z-10 mx-auto max-w-7xl w-full px-6 md:px-10 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="text-gold text-xs tracking-[0.3em] uppercase mb-6">Custom Tattoo Artist · Abuja &amp; Beyond
+                </p>
+                <h1 class="font-display text-[clamp(3.5rem,12vw,8rem)] leading-[0.95] uppercase">
+                    INK<br>YOUR<br><span class="text-gold">STORY</span>
+                </h1>
+                <p class="text-muted max-w-md mt-6 mb-8 leading-relaxed">
+                    Custom tattoos that honour your story. Clean lines, timeless design — applied wherever
+                    you are across Abuja, Nasarawa, and Plateau States.
+                </p>
+                <a href="#booking"
+                    class="inline-block bg-gold text-ink font-medium tracking-wide uppercase text-sm px-8 py-4 hover:bg-offwhite transition-colors">
+                    Book a Session
+                </a>
+            </div>
+            <div class="hidden md:block aspect-4/5 bg-card border border-white/5 rounded-sm overflow-hidden">
+                <img src="./src/public/ba385a52-67d9-4645-b550-29449a21e2ae.jpeg" alt="" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 md:py-32 border-t border-white/5">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+            <div class="grid md:grid-cols-2 gap-16 items-start">
+                <div class="reveal">
+                    <p class="text-gold text-xs tracking-[0.3em] uppercase mb-4">About the Artist</p>
+                    <h2 class="font-display text-4xl md:text-6xl uppercase leading-tight mb-6">Wuddetarimin<br>Seektatts
+                    </h2>
+                    <div class="w-16 h-px bg-gold mb-8"></div>
+                    <div class="space-y-5 text-muted leading-relaxed">
+                        <p>I'm a self-taught tattoo artist with five years of hands-on experience and a deep commitment
+                            to the craft. My journey started with independent study — learning technique, design, skin
+                            preparation, hygiene, and client care from the ground up.</p>
+                        <p>Every tattoo I create is one-of-a-kind. I draw from street art, fine art, music, and personal
+                            storytelling to design pieces that carry meaning and stay sharp for years to come.</p>
+                        <p>Based in Abuja and operating as a mobile artist, I bring the studio to you — at your location
+                            or at special events, without compromise on quality or safety.</p>
+                    </div>
+                </div>
+
+                <div class="reveal grid gap-4">
+                    <div class="bg-card border border-white/5 p-8">
+                        <div class="font-display text-5xl text-gold mb-2">5+</div>
+                        <div class="text-muted text-sm leading-relaxed">Years of experience in the craft, building
+                            technique and refining an independent style.</div>
+                    </div>
+                    <div class="bg-card border border-white/5 p-8">
+                        <div class="font-display text-5xl text-gold mb-2">100%</div>
+                        <div class="text-muted text-sm leading-relaxed">Custom designs — no flash repeated twice. Each
+                            tattoo is drawn specifically for you.</div>
+                    </div>
+                    <div class="bg-card border border-white/5 p-8">
+                        <div class="font-display text-5xl text-gold mb-2">3</div>
+                        <div class="text-muted text-sm leading-relaxed">States covered: Abuja FCT, Nasarawa, and
+                            Plateau. Travel beyond available on request.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK — CAROUSEL -->
+    <section id="work" class="py-24 md:py-32 border-t border-white/5">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+            <div class="reveal flex flex-wrap items-end justify-between gap-6 mb-12">
+                <div>
+                    <p class="text-gold text-xs tracking-[0.3em] uppercase mb-4">Portfolio</p>
+                    <h2 class="font-display text-4xl md:text-6xl uppercase leading-tight mb-4">The Work</h2>
+                    <div class="w-16 h-px bg-gold mb-4"></div>
+                    <p class="text-muted max-w-md">A selection of custom pieces across styles — each one designed from
+                        scratch for the person wearing it.</p>
+                </div>
+
+                <!-- Carousel controls -->
+                <div class="flex gap-3">
+                    <button id="work-prev" aria-label="Previous"
+                        class="w-11 h-11 flex items-center justify-center border border-white/10 text-offwhite hover:border-gold hover:text-gold transition-colors">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"
+                            viewBox="0 0 24 24">
+                            <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <button id="work-next" aria-label="Next"
+                        class="w-11 h-11 flex items-center justify-center border border-white/10 text-offwhite hover:border-gold hover:text-gold transition-colors">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"
+                            viewBox="0 0 24 24">
+                            <path d="M9 6l6 6-6 6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Track -->
+            <div id="work-track"
+                class="reveal work-track flex gap-5 overflow-x-auto no-scrollbar pb-4 -mx-6 px-6 md:-mx-10 md:px-10">
+
+                <!-- Featured / large card -->
+                <div
+                    class="work-card group relative shrink-0 w-[85vw] md:w-[55%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/believe.jpeg" alt="Fine line tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-5 left-5 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Fine
+                        Line</span>
+                </div>
+
+                <!-- Smaller cards -->
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/cheetah.jpeg" alt="Blackwork tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Blackwork</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/dream-chasers.jpeg" alt="Illustrative tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Illustrative</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/eagle.jpeg" alt="Script tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Script</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/flower.jpeg" alt="Geometric tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Geometric</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/GOE.jpeg" alt="Portrait tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Portrait</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/ose.jpeg" alt="Tribal tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Tribal</span>
+                </div>
+
+                <div
+                    class="work-card group relative shrink-0 w-[60vw] md:w-[28%] aspect-4/5 bg-card border border-white/5 overflow-hidden">
+                    <img src="./src/public/tiger-claws.jpeg" alt="Mixed style tattoo"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-linear-to-t from-ink/80 via-transparent to-transparent"></div>
+                    <span
+                        class="absolute bottom-4 left-4 text-xs uppercase tracking-[0.2em] bg-ink/70 border border-gold/40 text-gold px-3 py-1.5">Mixed</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STYLE -->
+    <section id="style" class="py-24 md:py-32 border-t border-white/5">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+            <div class="reveal mb-14">
+                <p class="text-gold text-xs tracking-[0.3em] uppercase mb-4">Influences &amp; Style</p>
+                <h2 class="font-display text-4xl md:text-6xl uppercase leading-tight mb-4">The Language</h2>
+                <div class="w-16 h-px bg-gold"></div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-px bg-white/5 border border-white/5">
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">🎨</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Fine Art</div>
+                    <p class="text-muted text-sm leading-relaxed">Drawing from classical composition and painterly
+                        technique to give tattoos depth, balance, and visual weight that holds over time.</p>
+                </div>
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">🖌️</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Street Art</div>
+                    <p class="text-muted text-sm leading-relaxed">Bold forms, raw energy, and graphic confidence — the
+                        language of walls translated into wearable, permanent pieces.</p>
+                </div>
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">🎵</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Music</div>
+                    <p class="text-muted text-sm leading-relaxed">Rhythm, mood, and emotion encoded into design — pieces
+                        that feel like a record you'd play on repeat.</p>
+                </div>
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">📖</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Personal Stories</div>
+                    <p class="text-muted text-sm leading-relaxed">Your memories, milestones, and meaning turned into
+                        visual form. The most important work is always the most personal.</p>
+                </div>
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Clean Lines</div>
+                    <p class="text-muted text-sm leading-relaxed">A commitment to precision — every stroke intentional,
+                        every edge crisp, designs built to age gracefully and stay readable.</p>
+                </div>
+                <div class="reveal bg-ink p-8 hover:bg-card transition-colors">
+                    <div class="text-3xl mb-4">🕰️</div>
+                    <div class="font-display text-xl uppercase tracking-wide mb-2">Timeless Design</div>
+                    <p class="text-muted text-sm leading-relaxed">Avoiding trends that fade. Pieces designed to feel as
+                        right in twenty years as they do the day you walk out.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-24 md:py-32 border-t border-white/5">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+            <div class="reveal mb-14">
+                <p class="text-gold text-xs tracking-[0.3em] uppercase mb-4">Rates</p>
+                <h2 class="font-display text-4xl md:text-6xl uppercase leading-tight mb-4">Pricing</h2>
+                <div class="w-16 h-px bg-gold"></div>
+            </div>
+
+            <div class="reveal grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+                <div class="bg-card border border-white/5 p-8">
+                    <div class="text-muted text-xs uppercase tracking-[0.2em] mb-3">Starting from</div>
+                    <div class="font-display text-4xl mb-4"><span class="text-gold text-2xl align-top">₦</span>20,000
+                    </div>
+                    <p class="text-muted text-sm leading-relaxed">Minimum charge for any session, regardless of size or
+                        placement. Final cost depends on complexity, size, and detail.</p>
+                </div>
+                <div class="bg-ink border border-gold p-8">
+                    <div class="text-gold text-xs uppercase tracking-[0.2em] mb-3">Booking Deposit</div>
+                    <div class="font-display text-4xl mb-4 text-gold"><span class="text-2xl align-top">₦</span>5,000
+                    </div>
+                    <p class="text-muted text-sm leading-relaxed">Non-refundable deposit required to confirm your
+                        appointment. Deducted from the total cost of your session.</p>
+                </div>
+                <div class="bg-card border border-white/5 p-8">
+                    <div class="text-muted text-xs uppercase tracking-[0.2em] mb-3">Mobile Service</div>
+                    <div class="font-display text-2xl uppercase tracking-wide mb-4 leading-snug">Your<br>Location</div>
+                    <p class="text-muted text-sm leading-relaxed">No studio fee. I come to you at any client-approved
+                        location across Abuja, Nasarawa, and Plateau States.</p>
+                </div>
+                <div class="bg-card border border-white/5 p-8">
+                    <div class="text-muted text-xs uppercase tracking-[0.2em] mb-3">Events</div>
+                    <div class="font-display text-2xl uppercase tracking-wide mb-4 leading-snug">Special<br>Rates</div>
+                    <p class="text-muted text-sm leading-relaxed">Available for pop-ups, events, and brand activations.
+                        Reach out to discuss event-specific arrangements.</p>
+                </div>
+            </div>
+
+            <div class="reveal bg-card border border-white/5 p-8 md:p-12">
+                <p class="text-gold text-xs tracking-[0.3em] uppercase mb-6">Booking Policies</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex gap-4">
+                        <div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></div>
+                        <p class="text-muted text-sm leading-relaxed">A <strong class="text-offwhite">₦5,000
+                                non-refundable deposit</strong> is required to secure all appointments and is applied to
+                            your final total.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></div>
+                        <p class="text-muted text-sm leading-relaxed"><strong class="text-offwhite">48-hour
+                                notice</strong> is required for any rescheduling. Same-day cancellations forfeit the
+                            deposit.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></div>
+                        <p class="text-muted text-sm leading-relaxed"><strong class="text-offwhite">No refunds</strong>
+                            are issued on completed tattoos. Concerns about the healed result will be reviewed on a
+                            case-by-case basis.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></div>
+                        <p class="text-muted text-sm leading-relaxed">Final pricing is confirmed after a consultation
+                            based on size, placement, and design complexity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="py-24 md:py-32 border-t border-white/5">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="reveal">
+                    <p class="text-gold text-xs tracking-[0.3em] uppercase mb-4">Get in Touch</p>
+                    <h2 class="font-display text-4xl md:text-6xl uppercase leading-tight mb-4">Book Your Session</h2>
+                    <div class="w-16 h-px bg-gold mb-8"></div>
+                    <div class="space-y-4 text-muted leading-relaxed mb-8">
+                        <p>Ready to start? Send across your idea — a rough concept, a reference image, a feeling. I'll
+                            work with you to design something that fits your vision and your skin.</p>
+                        <p>I operate across Abuja FCT and surrounding states. For locations outside these areas, travel
+                            may be available — just ask.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="text-xs uppercase tracking-[0.2em] border border-gold/40 text-gold px-4 py-2">Abuja
+                            FCT</span>
+                        <span
+                            class="text-xs uppercase tracking-[0.2em] border border-gold/40 text-gold px-4 py-2">Nasarawa
+                            State</span>
+                        <span
+                            class="text-xs uppercase tracking-[0.2em] border border-gold/40 text-gold px-4 py-2">Plateau
+                            State</span>
+                        <span class="text-xs uppercase tracking-[0.2em] border border-white/10 text-muted px-4 py-2">+
+                            Travel Available</span>
+                    </div>
+                </div>
+
+                <form class="reveal space-y-5" onsubmit="event.preventDefault(); handleBooking();">
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Your Name</label>
+                        <input type="text" placeholder="Full name"
+                            class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite placeholder:text-muted/60 focus:outline-none focus:border-gold transition-colors" />
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Phone /
+                                WhatsApp</label>
+                            <input type="tel" placeholder="+234..."
+                                class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite placeholder:text-muted/60 focus:outline-none focus:border-gold transition-colors" />
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Email
+                                (optional)</label>
+                            <input type="email" placeholder="you@email.com"
+                                class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite placeholder:text-muted/60 focus:outline-none focus:border-gold transition-colors" />
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Type of Tattoo</label>
+                        <select
+                            class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite focus:outline-none focus:border-gold transition-colors">
+                            <option value="" disabled selected>Select a style</option>
+                            <option>Fine Line</option>
+                            <option>Blackwork</option>
+                            <option>Illustrative</option>
+                            <option>Script / Lettering</option>
+                            <option>Geometric</option>
+                            <option>Portrait</option>
+                            <option>Tribal / Cultural</option>
+                            <option>Not sure — let's discuss</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Location (State /
+                            City)</label>
+                        <input type="text" placeholder="e.g. Abuja, Nasarawa..."
+                            class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite placeholder:text-muted/60 focus:outline-none focus:border-gold transition-colors" />
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-[0.2em] text-muted mb-2">Tell me about your
+                            idea</label>
+                        <textarea rows="4"
+                            placeholder="Describe your concept, placement, size, references — anything helps."
+                            class="w-full bg-card border border-white/10 px-4 py-3 text-offwhite placeholder:text-muted/60 focus:outline-none focus:border-gold transition-colors resize-vertical"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="submit-btn w-full bg-gold text-ink font-medium uppercase tracking-[0.2em] text-sm px-8 py-4 hover:bg-offwhite transition-colors">
+                        Send Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 md:py-32 border-t border-white/5">
+        <div class="reveal mx-auto max-w-3xl px-6 text-center">
+            <h2 class="font-display text-5xl md:text-7xl uppercase leading-tight mb-6">LET'S<br><span
+                    class="text-gold">TALK INK</span></h2>
+            <p class="text-muted leading-relaxed mb-10">
+                Have a question, a half-formed idea, or just want to see what's possible?<br>Reach out directly — I
+                respond to everything.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-8">
+                <a href="mailto:seektatts321@gmail.com"
+                    class="flex items-center gap-2 text-sm hover:text-gold transition-colors">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+                        viewBox="0 0 24 24">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m2 7 10 7 10-7" />
+                    </svg>
+                    seektatts321@gmail.com
+                </a>
+                <a href="https://tiktok.com/@Seektatts" target="_blank"
+                    class="flex items-center gap-2 text-sm hover:text-gold transition-colors">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z" />
+                    </svg>
+                    @Seektatts on TikTok
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/5 py-8">
+        <p class="text-center text-muted text-xs tracking-wide">© 2025 <span class="text-gold">Seektatts</span> ·
+            Wuddetarimin · Custom Tattoo Artist · Abuja, Nigeria</p>
+    </footer>
+
+    <script src="scrpt.js"></script>
+</body>
+
+</html>

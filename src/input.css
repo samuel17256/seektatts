@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  colors : {
+    --ink: #0a0a0a;
+    --card: #161616;
+    --gold: #c8a96e;
+    --offwhite: #f0ede8;
+    --muted: #888;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  overflow-x: hidden;
+}
+
+/* Hide scrollbar but keep scroll for carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hero watermark */
+.hero-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(6rem, 22vw, 22rem);
+  color: rgba(255, 255, 255, 0.03);
+  white-space: nowrap;
+  letter-spacing: 0.05em;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hamburger */
+.hamburger-line {
+  display: block;
+  height: 2px;
+  width: 22px;
+  background: var(--tw-gradient-stops, #f0ede8);
+  background: #f0ede8;
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+#hamburger.open .line1 {
+  transform: translateY(7px) rotate(45deg);
+}
+#hamburger.open .line2 {
+  opacity: 0;
+}
+#hamburger.open .line3 {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+#mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+#mobile-menu.open {
+  max-height: 20rem;
+}
+
+/* Carousel snap */
+.work-track {
+  scroll-snap-type: x mandatory;
+}
+.work-card {
+  scroll-snap-align: start;
+}
